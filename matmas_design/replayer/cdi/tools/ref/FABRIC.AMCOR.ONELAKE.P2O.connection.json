@@ -1,0 +1,41 @@
+[
+ {
+  "@type": "connection",
+  "id": "@1",
+  "name": "FABRIC.AMCOR.ONELAKE.P2O",
+  "description": "",
+  "runtimeEnvironmentId": "@9Nsrpw4jLaMha1GCSorpO0",
+  "instanceName": "Microsoft OneLake",
+  "instanceDisplayName": "Microsoft Fabric OneLake",
+  "shortDescription": "",
+  "type": "TOOLKIT_CCI",
+  "baseType": "TOOLKIT",
+  "subType": "TOOLKIT_CCI",
+  "port": 0,
+  "majorUpdateTime": "2026-11-17T05:46:22.000Z",
+  "timeout": 60,
+  "connParams": {
+   "agentId": "018Z0P08000000000004",
+   "clientID": "7730fa35-0f7f-4e05-b58c-aee7d165f4a3",
+   "agentGroupId": "018Z0P2500000000000A",
+   "lakehousePath": "lh_p2o_intg_dev/Files",
+   "tenantID": "fe9c207f-da30-4226-82b5-bff6ef031c8c",
+   "workspaceName": "ws_p2o_intg_dev",
+   "clientSecret": "",
+   "authenticationType": "Service Principal Authentication",
+   "endPointSuffix": "fabric.microsoft.com",
+   "orgId": "018Z0P"
+  },
+  "internal": false,
+  "federatedId": "aHJH3tHOCgJj59wmDtIsKs",
+  "retryNetworkError": false,
+  "supportsCCIMultiGroup": false,
+  "metadataBrowsable": true,
+  "supportLabels": true,
+  "vaultEnabled": false,
+  "vaultEnabledParams": [],
+  "connectorGuid": "com.informatica.adapter.onelake",
+  "isRtAttrsRefreshRequired": false,
+  "connectorStatus": "ACTIVE"
+ }
+]

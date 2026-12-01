@@ -1,0 +1,12 @@
+[
+ {
+  "@type": "runtimeEnvironment",
+  "id": "@1",
+  "name": "US.US02.01",
+  "isSystemAgentGroup": false,
+  "isShared": false,
+  "federatedId": "9Nsrpw4jLaMha1GCSorpO0",
+  "createTimeUTC": "2021-09-22T09:59:40.000Z",
+  "updateTimeUTC": "2021-09-22T10:00:24.000Z"
+ }
+]

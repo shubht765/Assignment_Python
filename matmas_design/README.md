@@ -15,6 +15,7 @@
 | `sql/04_test_without_cdi.sql` | SQL-only test of upsert, duplicate file, reject and retry, with expected results |
 | `sql/00_drop_all.sql` | DEV only: drops every MATMAS object |
 | `samples/` | 6-field test files for JDE, Vision and SAP |
+| `replayer/README_REPLAYER.md` | **Replayer** for `tf_metadata_driven_20_11`: re-runs FAILED configs with config checks, an OneLake file check and re-collect from the source; analysis of the main pipeline's issues |
 | `01_MATMAS_Design.md`, `cdi/IMPORT_README.md`, `cdi/CDI_Build_Guide.md`, `cdi/import/MATMAS_CDI_Import_Full.zip`, `..._Part1_Mappings.zip` | Earlier all-IDMC design (load in IDMC mappings). Kept for reference |
 
 Run order:
@@ -27,6 +28,6 @@ Run order:
 All SQL names follow the database standard: lower case with underscores (`cfg.matmas_route_config`, `matmas.jde_material_master`, column `erp_item_number`), flags as `bit`, config tables in schema `cfg`.
 
 Verification status:
-- The SQL parses with a T-SQL parser. It has not been executed here, because no SQL Server is available.
+- The SQL (`sql/01`–`04` and `replayer/sql`) was executed on SQL Server 2022; every expected result in `04_test_without_cdi.sql` and `replayer/sql/test/T01` matched.
 - The IDMC package was checked against real IDMC exports: checksums, internal references and taskflow links verify; decisions use the published format (field on the left).
 - The notebook was run here against a simulated lakehouse folder and a simulated database (archive, duplicate, bad header, wrong field count, apply failure, retry, reconcile after reapply, wait for COLLECTED, stability gate). It has not run in Fabric yet.

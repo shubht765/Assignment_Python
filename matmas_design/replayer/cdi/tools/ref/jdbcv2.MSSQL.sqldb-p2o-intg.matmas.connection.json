@@ -1,0 +1,42 @@
+[
+ {
+  "@type": "connection",
+  "id": "@1",
+  "name": "jdbcv2.MSSQL.sqldb-p2o-intg.matmas",
+  "runtimeEnvironmentId": "@9Nsrpw4jLaMha1GCSorpO0",
+  "instanceName": "JDBCV2",
+  "instanceDisplayName": "JDBCV2",
+  "type": "TOOLKIT_CCI",
+  "baseType": "TOOLKIT",
+  "subType": "TOOLKIT_CCI",
+  "port": -1,
+  "majorUpdateTime": "2026-11-20T07:53:10.000Z",
+  "timeout": 60,
+  "connParams": {
+   "quoteChar": "None",
+   "agentId": "018Z0P08000000000004",
+   "retrycount": "0",
+   "supportmixedcaseidentifier": "false",
+   "connectionstring": "jdbc:sqlserver://p4qjz7rq3itefavvx73o6ay4rq-sf3qcbb4bwcupceovfkzeprbga.database.fabric.microsoft.com:1433;database={sqldb-p2o-intg-dev-c4aef771-f306-4050-983f-016f145a37fc};encrypt=true;trustServerCertificate=false;hostNameInCertificate=*.database.fabric.microsoft.com;authentication=ActiveDirectoryServicePrincipal",
+   "agentGroupId": "018Z0P2500000000000A",
+   "orgId": "018Z0P",
+   "retryinterval": "0",
+   "password": "",
+   "autocommit": "false",
+   "subtype": "Azure SQL Database",
+   "jdbcdriverclassname": "com.microsoft.sqlserver.jdbc.SQLServerDriver",
+   "username": "7730fa35-0f7f-4e05-b58c-aee7d165f4a3"
+  },
+  "internal": false,
+  "federatedId": "0qu6lYJm6yidM1W7pmm3A6",
+  "retryNetworkError": false,
+  "supportsCCIMultiGroup": false,
+  "metadataBrowsable": true,
+  "supportLabels": true,
+  "vaultEnabled": false,
+  "vaultEnabledParams": [],
+  "connectorGuid": "com.informatica.adapter.jdbc_v2",
+  "isRtAttrsRefreshRequired": false,
+  "connectorStatus": "ACTIVE"
+ }
+]
